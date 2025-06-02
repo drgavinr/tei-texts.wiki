@@ -2,7 +2,7 @@ Each page listed below contains notes and references about a person mentioned in
 
 * [[David Avys]]
 * [[Henry Billingsley]]
-* Davy the horsemn, see [[David Avys]]
+* Davy the horseman, see [[David Avys]]
 * [[Colonel Fiennes]]
 * [[Abraham Moline]]
 * [[Lord Mountjoy]]
