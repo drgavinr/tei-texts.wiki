@@ -6,4 +6,5 @@ Each page listed below contains notes and references about a person mentioned in
 * [[Abraham Moline]]
 * [[Lord Mountjoy]]
 * [[Nehemiah Wharton]]
+* [[Anne Willingham (nee Eaton)]]
 * [[George Willingham]]
