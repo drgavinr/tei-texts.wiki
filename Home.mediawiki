@@ -1,0 +1,7 @@
+This wiki collects notes and references relating to Nehemiah Wharton's letters.
+
+== Named entities ==
+
+Each page in the list contains a group of links to pages about named entities of that type. Each of those pages usually contains notes about one specific entity. Page names will not match values of @key is rs tags in the XML source code.
+
+* [[People]]
