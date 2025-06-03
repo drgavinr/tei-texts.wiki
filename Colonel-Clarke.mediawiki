@@ -1,4 +1,17 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Disambiguation
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
 
 Wharton's letters mention a parliamentarian Colonel Clarke, who was with Sir William Balfour around the time of Powick Bridge. There was no colonel of this name in Essex's army, but there was a captain of horse called Edward Clarke or Clerke.<ref>Alan Turton, ''Chief Strength of the Army: Essex’s Horse (1642–1645)'' (Leigh-on-Sea: Partizan Press, 1992), p. 25; TNA, SP 28/143, Account of Francis Vernon, ff. 13v, 21r, 23v, 32r, 35r ([https://github.com/drgavinr/cc-by-data/tree/main/army-pay/essex-army-accounts transcript]).</ref> Wharton may have meant this officer and got his rank wrong, or may have meant a different officer and got his name wrong.
 
