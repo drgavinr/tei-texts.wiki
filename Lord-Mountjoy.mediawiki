@@ -1,4 +1,11 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Disambiguation
+|}
 
 Wharton states that 'Saturday morninge the Lord munioy and his sonne were taken ridinge through the towne'. Ellis (1853), Peachey (1989), and Robinson (2012) all independently mistranscribed this as 'Munioz', but the final character matches 'y' at the end of many other words, including some nearby on the same page. When Wharton writes 'z', it closely resembles a modern printed 'z'.
 
