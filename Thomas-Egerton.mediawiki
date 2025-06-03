@@ -1,4 +1,17 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Individual
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
 
 Thomas Egerton or Edgerton was quartermaster to [[Denzil Holles's Foot Regiment]].<ref>TNA, SP 28/143, Account of Francis Vernon, f. 39r ([https://github.com/drgavinr/cc-by-data/tree/main/army-pay/essex-army-accounts transcript]).</ref> It appears from one of Wharton's letters that he was known to [[Abraham Moline]].
 
