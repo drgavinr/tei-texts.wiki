@@ -1,4 +1,17 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Individual
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
 
 The letters repeatedly mention a horseman called Davy who had been one of [[Nehemiah Wharton]]'s fellow servants in the household of [[George Willingham]]. No previous edition has identified him. He must have been the rider of the grey horse that Willingham contributed on [https://github.com/drgavinr/cc-by-data/tree/main/propositions the Propositions] on 15 July 1642.<ref>TNA, SP 28/131/3,f. 19r. This source cannot be quoted here because its copyright status and licence are not compatible with this repository's CC0 licence. A transcript of the whole source is freely available in [https://github.com/drgavinr/cc-by-data/tree/main/propositions/horses cc-by-data/propositons/horses].</ref> The rider's name was recorded as David Avys, which may or may not be a phonetic spelling of a mishearing of Davy Davies. He was equipped with a carbine, a pair of pistols, a buffcoat, and a sword, which was by far the most common combination of equipment provided with horses on the Propositions. Peachey correctly inferred that Willingham had provided a horse and rider without knowing the source to confirm it.<ref>Stuart Peachey (ed.), ''The Edgehill Campaign and the Letters of Nehemiah Wharton'' (Leigh on Sea, Partizan Press, 1989), p. 32.</ref>
 
