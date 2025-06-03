@@ -1,4 +1,17 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Individual
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
 
 George Willingham was the former master of [[Nehemiah Wharton]] and the recipient of his letters at the [[Golden Anchor, St Swithin's Lane, London]]. He traded as a merchant and was a member of the Painter Stainers' Company. He died in 1651.
 
