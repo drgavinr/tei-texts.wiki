@@ -1,4 +1,4 @@
-This wiki collects notes and references relating to Nehemiah Wharton's letters.
+This wiki collects notes and references relating to Nehemiah Wharton's letters. It is not intended to give exhaustive coverage of every entity named in the letters.
 
 == Named entities ==
 
@@ -7,3 +7,18 @@ Each page in the list contains a group of links to pages about named entities of
 * [[People]]
 * [[Places]] (can include settlements, buildings, streets, parishes, landscapes)
 * [[Units]] (military units and other organizations)
+* [[Events]] (battles and any other events)
+
+== Definitions ==
+
+Definitions of words and types of named entity:
+
+* [[Foot regiment]]
+* [[Livery company]]
+* [[Servant]]
+
+== Sources ==
+
+* [[Online sources]]: links to commonly used online sources
+* [[Cokayne, Complete Peerage]]
+* [[Peacock, Army List]]
