@@ -1,0 +1,20 @@
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Individual
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
+
+Thomas Ballard was colonel of a [https://wiki.bcw-project.org.uk/parliamentarian/foot-regiments/thomas-ballard foot regiment] in Essex's Army. He was not Major-General of the army: that position was held by [[Sir John Merrick]] throughout the period covered by Wharton's letters. Although Wharton sometimes refers to Ballard as Sergeant-Major, this seems to mean brigade commander. The army treasurer's accounts mention money to be delivered to Sergeant-Major Ballard, Sir Henry Cholmley, and Sir Edward Peto for the army at Coventry on 30 August 1642, and another payment to Ballard as major of a brigade for a month beginning 11 November 1642.<ref>TNA, SP 28/143, Account of Francis Vernon, ff. 16v, 47r ([https://github.com/drgavinr/cc-by-data/tree/main/army-pay/essex-army-accounts transcript]).</ref> Where Wharton refers to a Sergeant-Major-General without specifying a name, he could mean Ballard or Merrick. For disambiguation, more information will be needed about their locations from other sources.
+
+== References ==
+
+<references/>
