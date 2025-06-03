@@ -1,4 +1,11 @@
-Back to [[People]].
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Disambiguation
+|}
 
 Wharton's letters sometimes mention a colonel called Vines or Foynes who commanded a horse troop and was present at Powick Bridge. These are within the expected range of spellings for Fiennes, but there was no colonel with this or a similar surname in Essex's army in 1642. Nathaniel, John, and Francis Fiennes were all paid as captains of horse only.<ref>TNA, SP 28/143, Account of Francis Vernon, ff. 5v, 6r, 8v, 44r, 46r give the earliest and latest payments in 1642 ([https://github.com/drgavinr/cc-by-data/tree/main/army-pay/essex-army-accounts transcript]).</ref> Nathaniel was first paid as colonel shortly before he left to take up a new command in the west in March 1643.<ref>TNA, SP 28/143, Account of Francis Vernon, f. 54r.</ref>
 
