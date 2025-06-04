@@ -20,5 +20,9 @@ Definitions of words and types of named entity:
 == Sources ==
 
 * [[Online sources]]: links to commonly used online sources
+
+Pages for individual sources that make it easier to cite them frequently and gives notes about their problems:
+
 * [[Cokayne, Complete Peerage]]
+* [[Indigent Officers]]
 * [[Peacock, Army List]]
