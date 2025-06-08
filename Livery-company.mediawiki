@@ -32,6 +32,7 @@ If a tradesman was described as, or described himself as, a 'haberdasher', it co
 * he was actually trading as a haberdasher but was a freeman of a different company.
 * he was actually trading as a haberdasher but was not a freeman.
 
+If it's found that a person's trade does not match their company, this does not need a special explanation. It was very common in the 17th century.
 
 == Livery ==
 
