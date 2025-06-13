@@ -1,0 +1,20 @@
+{|
+|-
+| Category:
+| [[People]]
+|-
+| Type:
+| Disambiguation
+|-
+| Wikidata ID:
+|
+|-
+| ODNB:
+|
+|}
+
+Wharton sent regards to a Mr Chappell from himself and Mr Chappell's man. A possible match is Arthur Chapell, merchant of Sherborne Lane, London, who contributed a horse on [https://github.com/drgavinr/cc-by-data/tree/main/propositions the Propositions] ridden by John Price.<ref>TNA, SP 28/131/3, f. 16r ([https://github.com/drgavinr/cc-by-data/tree/main/propositions/horses transcript]).</ref> Sherborne Lane is very close to St Swithin's Lane.
+
+== References ==
+
+<references/>
